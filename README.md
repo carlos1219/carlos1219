@@ -10,6 +10,7 @@ Analista de seguridad de aplicaciones (AppSec) y desarrollador full stack en **G
 
 - 🎓 Máster en Ciberseguridad
 - 🛡️ Foco: AppSec, DevSecOps, seguridad en pipelines y contenedores
+- 🔎 También hago pentesting y bug bounty, siempre dentro del alcance y las reglas de cada programa
 
 ## 🚀 Proyecto destacado: [NAVE](https://github.com/carlos1219/nave)
 
@@ -21,6 +22,17 @@ Plataforma SAST/SCA para GitHub. Analiza cada push y pull request con **Semgrep*
 - **Seguridad documentada y comprobada.** Modelo de amenazas STRIDE, 34 decisiones de arquitectura (ADR) y una revisión como atacante con 36 hallazgos, cada corrección con su test de regresión.
 - **Cadena de suministro.** Imágenes fijadas por digest, dependencias con hash, acciones fijadas por SHA, SBOM CycloneDX, firma con cosign y OpenSSF Scorecard.
 - **Calidad.** Unos 2.900 tests, arquitectura hexagonal verificada en CI y una CI que se escanea a sí misma.
+
+## 🎯 Proyecto destacado: [AutoHunter](https://github.com/carlos1219/autohunter)
+
+Automatización de bug bounty que **trata las reglas de cada programa como fuente de verdad**. Un LLM lee las reglas una vez y escribe una política en JSON; el código determinista la aplica en cada petición. Si hay duda, se queda en pasivo.
+
+![Panel de AutoHunter con datos ficticios](https://raw.githubusercontent.com/carlos1219/autohunter/main/docs/img/demo.gif)
+
+- **El LLM propone, el código decide.** Una política ambigua degrada a solo pasivo; fallar siempre cierra.
+- **Control de salida.** Un proxy local solo deja salir tráfico hacia hosts dentro del alcance.
+- **Recon, n-day, móvil y auditorías de cliente** con informe PDF generado a partir de la evidencia. Los informes nunca se envían solos.
+- **Panel local endurecido** (solo 127.0.0.1, token de sesión, comprobación de Host/Origin) y 278 tests con CI.
 
 ## 🧰 Stack
 
@@ -35,6 +47,8 @@ Plataforma SAST/SCA para GitHub. Analiza cada push y pull request con **Semgrep*
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 Seguridad: Semgrep · Trivy · gVisor · Sigstore/cosign · OpenSSF Scorecard · CodeQL · Dependabot
+
+Ofensiva: subfinder · httpx · nuclei · ffuf · Burp Suite · jadx · MobSF · OWASP ZAP
 
 ## 🫀 Otro proyecto: BlutTruck
 
